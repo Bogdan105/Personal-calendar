@@ -1,0 +1,27 @@
+.list {
+    list-style: none;
+}
+.header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgba(216, 87, 130, 0.582);
+    border-radius: 1rem 1rem 0px 0px;
+}
+.title, .status {
+    margin: 0;
+}
+.item {
+    max-width: 300px;
+    
+}
+.isRevelant {
+    color: greenyellow;
+}
+.isOverdue {
+    color: red;
+}
+.info {
+    background-color: bisque;
+}
