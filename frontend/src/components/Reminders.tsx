@@ -1,4 +1,5 @@
-import styles from './MainPage.module.css'
+import styles from './Reminders.module.css'
+import { reminders } from '../data/reminders'
 
 function MainPage() {
     

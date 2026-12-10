@@ -1,9 +1,9 @@
-import MainPage from './components/MainPage'
+import Reminders from './components/Reminders'
 
 
 function App() {
     return (
-        <MainPage/>
+        <Reminders/>
     )
 }
 

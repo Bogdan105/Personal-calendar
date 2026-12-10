@@ -1,5 +1,8 @@
 .list {
     list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 300px);
+    gap: 16px;
 }
 .header {
     display: flex;
@@ -7,14 +10,17 @@
     align-items: center;
     flex-direction: column;
     background-color: rgba(216, 87, 130, 0.582);
-    border-radius: 1rem 1rem 0px 0px;
+    border-radius: 6px 6px 0px 0px;
+    padding: 12px;
 }
 .title, .status {
     margin: 0;
 }
 .item {
-    max-width: 300px;
-    
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    overflow: hidden;
 }
 .isRevelant {
     color: greenyellow;
@@ -23,5 +29,6 @@
     color: red;
 }
 .info {
-    background-color: bisque;
+    padding: 12px;
+    background-color: rgb(255, 219, 171);
 }
