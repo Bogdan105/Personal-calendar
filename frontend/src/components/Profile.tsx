@@ -4,15 +4,25 @@ function Profile() {
 
 
     return (
-        <article>
-            {/* Аватар пользователя */}
-            <img className={styles.userImage} src="" alt="" />
-            {/* Имя пользователя */}
-            <h2></h2>
-            {/* Информация о пользователе */}
-            <p>Росссия, Краснодар</p>
-            <p>Родился 28 марта 2006 года</p>
-            <p>Знак зодиака: Овен</p>
+        <article className={styles.profile}>
+            <header className={styles.header}>
+                <img className={styles.userImage} src="" alt="" />
+                <h2 className={styles.userName}>Богдан Лабарешных</h2>
+            </header>
+            <ul className={styles.infoList}>
+                <li className={styles.infoItem}>
+                    <span className={styles.label}>Место жительства:</span>
+                    <span>Россия, Краснодар</span>
+                </li>
+                <li className={styles.infoItem}>
+                    <span className={styles.label}>Дата рождения:</span>
+                    <span>28 марта 2006 года</span>
+                </li>
+                <li className={styles.infoItem}>
+                    <span className={styles.label}>Знак зодиака:</span>
+                    <span>Овен</span>
+                </li>
+            </ul>
         </article>
     )
 }

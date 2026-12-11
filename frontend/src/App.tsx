@@ -4,7 +4,11 @@ import Reminders from './components/Reminders'
 
 function App() {
     return (
-        <Profile />
+        <main>
+            <Profile />
+            <Reminders />
+        </main>
+        
     )
 }
 
