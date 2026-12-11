@@ -32,3 +32,16 @@
     padding: 12px;
     background-color: rgb(255, 219, 171);
 }
+.term, .message {
+    margin: 0;
+}
+.term {
+    font-size: 14px;
+}
+.date {
+    font-size: 12px;
+}
+.message {
+    color: #111827;
+    font-size: 16px;
+}

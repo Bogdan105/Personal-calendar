@@ -13,11 +13,10 @@ function MainPage() {
                         <p className={`${styles.status} ${!taskStatus ? styles.isOverdue : styles.isRevelant}`}>{!taskStatus ? 'Просрочено' : 'Актуально'}</p>
                     </header>
                     <article className={styles.info}>
-                        <span>Интервал: </span>
-                        <time dateTime="2026-03-18">{item.creationData}</time>-<time dateTime="2026-03-20">20.03.2026</time>
-                        <p>Срок: 2 дня</p>
-                        <p>{item.info}</p>
-                        <input type="checkbox" />
+                        <span className={styles.date}>Интервал: </span>
+                        <time className={styles.date} dateTime="2026-03-18">{item.creationData}</time>-<time className={styles.date} dateTime="2026-03-20">20.03.2026</time>
+                        <p className={styles.term}>Срок: 2 дня</p>
+                        <p className={styles.message}>{item.info}</p>
                     </article>
                 </li>
                  
