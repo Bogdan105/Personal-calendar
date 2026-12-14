@@ -1,7 +1,7 @@
 export type Topic = {
-    id: string,
-    slug: string,
+    id: number,
     title: string,
+    slug: string,
     icon: string | null
 }
 
@@ -11,7 +11,7 @@ export type NewsItem = {
     description: string,
     url: string,
     sourceName: string,
-    imageUrl: string,
+    imageUrl: string | null,
     topicIds: number[],
     publishedAt: string,
 }

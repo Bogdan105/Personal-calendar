@@ -1,10 +1,10 @@
 import styles from './ProfilePreferenceToggle.module.css'
 import { toggles } from '../data/toggle'
+import { useEffect } from 'react'
 
 
 
 export function ProfilePreferenceToggle() {
-
 
     return (
         <article className={styles.form}>
@@ -16,7 +16,7 @@ export function ProfilePreferenceToggle() {
                     <li>
                         <label htmlFor="">
                             <input type="checkbox" />
-                            <span>{item.name}</span>
+                            <span>{item.title}</span>
                         </label>
                     </li>
                 ))}

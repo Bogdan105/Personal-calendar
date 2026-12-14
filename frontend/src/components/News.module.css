@@ -1,0 +1,26 @@
+.list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill ,300px);
+    gap: 40px;
+}
+.news {
+    border-radius: 8px;
+    overflow: hidden;
+}
+.newsImage {
+    width: 100%;
+    object-fit: cover;
+}
+.headerItem, .sourceName, .publishedAt {
+    margin: 0;
+}
+.sourceName {
+    font-size: 14px;
+    color: #333;
+}
+.publishedAt {
+    font-size: 12px;
+    color: #666;
+}

@@ -1,37 +1,40 @@
-type Toggle = {
-    id: number,
-    name: string,
-    slug: string
-}
-export const toggles: Toggle[] = [
+import type { Topic } from '../types/api'
+
+export const toggles: Topic[] = [
     {
         id: 0,
-        name: 'Политика',
-        slug: 'politico'
+        title: 'Политика',
+        slug: 'politico',
+        icon: null
     },
     {
         id: 1,
-        name: 'Животные',
-        slug: 'politico'
+        title: 'Животные',
+        slug: 'animal',
+        icon: null
     },
     {
         id: 2,
-        name: 'Футбол',
-        slug: 'politico'
+        title: 'Футбол',
+        slug: 'football',
+        icon: null
     },
     {
         id: 3,
-        name: 'Баскетбол',
-        slug: 'politico'
+        title: 'Баскетбол',
+        slug: 'basketball',
+        icon: null
     },
     {
         id: 4,
-        name: 'Фигурное катание',
-        slug: 'politico'
+        title: 'Фигурное катание',
+        slug: 'figvam',
+        icon: null
     },
     {
         id: 5,
-        name: 'Инновации',
-        slug: 'politico'
+        title: 'Инновации',
+        slug: 'ggwp',
+        icon: null
     }
 ]
