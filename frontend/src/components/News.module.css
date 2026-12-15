@@ -2,16 +2,19 @@
     list-style: none;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill ,300px);
+    grid-template-columns: repeat(auto-fill, 400px);
     gap: 40px;
 }
 .news {
     border-radius: 8px;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 .newsImage {
     width: 100%;
     object-fit: cover;
+    aspect-ratio: 16 / 9;
 }
 .headerItem, .sourceName, .publishedAt {
     margin: 0;
