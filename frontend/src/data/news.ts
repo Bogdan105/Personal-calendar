@@ -1,5 +1,8 @@
 import type { NewsItem } from "../types/api";
 
+
+const USE_MOCK = import.meta.env.VITE_USE_MOCK === 'true';
+
 export const newsList: NewsItem[] = [
     {
         id: 0,
@@ -22,3 +25,15 @@ export const newsList: NewsItem[] = [
         publishedAt: '20.12.2026',
     }
 ]
+
+export async function feathNews(): Promise<NewsItem[]> {
+    if (USE_MOCK) {
+        await new Promise((resolve) => setTimeout(resolve, 400))
+        return newsList
+    }
+
+    const res = await fetch('/data/me')
+    if (!res.ok) throw new Error('Не удалось получить новости')
+    return res.json()
+
+}
