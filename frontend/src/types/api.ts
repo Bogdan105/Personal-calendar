@@ -1,3 +1,5 @@
+import type { User } from "./user"
+
 export type Topic = {
     id: number,
     title: string,
@@ -21,7 +23,17 @@ export type FeedResponse = {
     currentPage: number,
     lastPage: number
 }
-
 export type UpdateTopicsPayload = {
     topics: [id: number, note: string | null]
+}
+export type AuthResponse = {
+    user: User,
+    token: string
+}
+export type RegisterPayload = {
+  name: string
+  surname: string
+  email: string
+  birthDate: string
+  password: string
 }

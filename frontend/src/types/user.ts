@@ -1,4 +1,8 @@
 export type User = {
-    id: number
-    name: number
+    id: number,
+    name: string,
+    surname: string,
+    email: string,
+    birthDate: string,
+    password: string
 }
